@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goal-Based Problem-Solving: The Paper Maze — Basics4AI</title>
+<meta name="description" content="Navigate from Start to Finish. Every backtrack counts as an adaptation — first to finish wins.">
+<link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand"><span class="mark">4AI</span>The Paper Maze</div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Individual activity · Goal-based problem-solving</span>
+    <h1>The Paper Maze</h1>
+    <p class="lede">Find your way from Start to Finish. Use the arrow keys, or click a highlighted square next to you. Every time you backtrack into a square you've already visited, that's an "adaptation" — first to finish wins!</p>
+  </div>
+</header>
+
+<div class="demo-shell">
+
+  <!-- ============== JOIN SCREEN ============== -->
+  <section id="joinScreen">
+    <div class="join-card">
+      <label for="nameInput">Your name</label>
+      <input type="text" id="nameInput" maxlength="40" autocomplete="off" placeholder="First name or nickname">
+      <button type="button" class="btn btn-primary" id="joinBtn">Start the Maze</button>
+      <p class="form-status" id="joinStatus"></p>
+    </div>
+  </section>
+
+  <!-- ============== MAZE SCREEN ============== -->
+  <section id="mazeScreen" class="hidden">
+    <div class="status-row">
+      <span class="my-name" id="myName"></span>
+      <div class="stat"><div class="stat-value" id="adaptationCount">0</div><div class="stat-label">Adaptations</div></div>
+      <div class="stat"><div class="stat-value" id="elapsedTime">0:00</div><div class="stat-label">Time</div></div>
+    </div>
+
+    <div class="finished-banner hidden" id="finishedBanner"></div>
+
+    <p class="move-hint" id="moveHint">Use arrow keys or click a highlighted square to move.</p>
+
+    <div class="maze-wrap">
+      <svg id="mazeSvg" class="maze-svg"></svg>
+    </div>
+
+    <div class="sidebar-card">
+      <h3>Live Leaderboard</h3>
+      <p class="fine">Ranked by who finished first.</p>
+      <ul class="leaderboard-list" id="leaderboardList"></ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <p class="fine">Basics4AI · Non-research demo — only your first name/nickname and progress are shown during this session; nothing is stored afterward. Part of Soumya K. De's PhD research, University at Buffalo.</p>
+  </div>
+</footer>
+
+<script src="/static/game.js"></script>
+</body>
+</html>

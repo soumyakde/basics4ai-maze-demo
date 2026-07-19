@@ -1,0 +1,81 @@
+/* Paper Maze demo — game-specific styles, layered on base.css */
+
+.hidden { display: none !important; }
+
+.demo-shell { max-width: 900px; margin: 0 auto; padding: 28px; }
+
+/* ---------- Join screen ---------- */
+.join-card {
+  border: 1px solid var(--line); background: var(--paper-alt); padding: 30px 34px; margin-bottom: 24px; max-width: 480px;
+}
+.join-card label { display: block; font-weight: 600; margin-bottom: 8px; }
+.join-card input[type="text"] {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line); background: var(--paper);
+  font-family: var(--font-sans); font-size: 1rem; margin-bottom: 14px;
+}
+.form-status { min-height: 1.2em; font-size: 0.85rem; }
+.form-status.error { color: var(--accent); }
+.form-status.ok { color: #2e7d4f; }
+
+/* ---------- Status row ---------- */
+.status-row {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+  padding: 14px 18px; border: 1px solid var(--line); background: var(--paper-alt); margin-bottom: 20px;
+}
+.status-row .stat { text-align: center; }
+.status-row .stat .stat-value { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 700; color: var(--accent); }
+.status-row .stat .stat-label { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--ink-soft); }
+
+/* ---------- Maze ---------- */
+.maze-wrap { display: flex; justify-content: center; margin-bottom: 20px; }
+.maze-svg { max-width: 100%; height: auto; touch-action: none; }
+.maze-wall { stroke: var(--ink); stroke-width: 3; stroke-linecap: square; }
+.maze-cell-visited { fill: var(--accent-tint); }
+.maze-cell-start { fill: rgba(46,125,79,0.18); }
+.maze-cell-finish { fill: var(--accent-tint); }
+.maze-token { fill: var(--accent); }
+.maze-clickable { fill: transparent; cursor: pointer; }
+.maze-clickable:hover { fill: rgba(156,122,47,0.15); }
+.maze-label { font-family: var(--font-mono); font-size: 10px; fill: var(--ink-soft); text-anchor: middle; }
+
+.move-hint { text-align: center; color: var(--ink-soft); font-size: 0.85rem; margin-bottom: 10px; }
+.blocked-flash { color: var(--accent); font-weight: 700; }
+
+.finished-banner {
+  border: 2px solid var(--gold); background: var(--paper-alt); padding: 18px 22px; text-align: center;
+  font-family: var(--font-serif); font-size: 1.15rem; font-weight: 700; margin-bottom: 20px;
+}
+
+/* ---------- Sidebar leaderboard ---------- */
+.sidebar-card { border: 1px solid var(--line); background: var(--paper); padding: 20px 22px; margin-bottom: 22px; }
+.leaderboard-list { list-style: none; padding: 0; margin: 0; }
+.leaderboard-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 9px 4px; border-bottom: 1px solid var(--line); font-size: 0.9rem;
+}
+.leaderboard-list li:last-child { border-bottom: none; }
+.leaderboard-list .lb-rank { font-family: var(--font-mono); color: var(--gold); width: 1.6em; flex-shrink: 0; font-weight: 700; }
+.leaderboard-list .lb-name { flex: 1; font-weight: 600; }
+.leaderboard-list .lb-name.me { color: var(--accent); }
+.leaderboard-list .lb-meta { font-family: var(--font-mono); font-size: 0.75rem; color: var(--ink-soft); }
+
+/* ---------- Facilitator ---------- */
+.empty-state { text-align: center; color: var(--ink-soft); padding: 40px 0; }
+.standings-table { width: 100%; border-collapse: collapse; }
+.standings-table th, .standings-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; font-size: 0.9rem; }
+.standings-table th { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: var(--ink-soft); }
+
+/* ---------- Standalone projection leaderboard page ---------- */
+.projection-shell { max-width: 900px; margin: 0 auto; padding: 40px 28px; }
+.projection-shell h1 { text-align: center; margin-bottom: 10px; }
+.projection-shell .sub { text-align: center; color: var(--ink-soft); margin-bottom: 30px; }
+.projection-list { list-style: none; padding: 0; margin: 0; border: 1px solid var(--line); }
+.projection-list li {
+  display: flex; align-items: center; gap: 20px; padding: 16px 24px; border-bottom: 1px solid var(--line); font-size: 1.2rem;
+}
+.projection-list li:last-child { border-bottom: none; }
+.projection-list li:nth-child(-n+3) { background: var(--accent-tint); }
+.projection-list .p-rank { font-family: var(--font-serif); font-weight: 700; font-size: 1.6rem; width: 1.4em; color: var(--gold); }
+.projection-list .p-name { flex: 1; font-weight: 700; }
+.projection-list .p-meta { font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-soft); width: 10em; text-align: right; }
+.projection-empty { text-align: center; color: var(--ink-soft); padding: 60px 0; font-size: 1.1rem; }

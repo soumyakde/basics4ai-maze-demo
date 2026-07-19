@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Leaderboard — The Paper Maze</title>
+<meta name="description" content="Projector-friendly live leaderboard for the Paper Maze activity.">
+<link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand"><span class="mark">4AI</span>Paper Maze — Live Leaderboard</div>
+  </div>
+</nav>
+
+<div class="projection-shell">
+  <h1>Live Leaderboard</h1>
+  <p class="sub">First to finish wins — adaptation count only breaks a tie.</p>
+  <ul class="projection-list" id="leaderboardList"></ul>
+  <p class="projection-empty hidden" id="emptyState">No one has finished yet.</p>
+</div>
+
+<script src="/static/leaderboard.js"></script>
+</body>
+</html>
