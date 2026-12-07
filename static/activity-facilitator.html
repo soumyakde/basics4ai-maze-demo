@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilitator — Paper Maze Questions</title>
+<meta name="description" content="Responses for the paper maze concept-question activity.">
+<link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand"><span class="mark">4AI</span>Paper Maze Questions — Facilitator</div>
+    <a href="/paper-maze" class="btn btn-outline" style="padding:8px 16px;">Learner page →</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Facilitator</span>
+    <h1>Responses</h1>
+    <p class="lede">Records strategy and reasoning only. No speed or time is stored, and no learning-gain claim is made. Responses live in server memory and are cleared on reset or redeploy, so download them first.</p>
+  </div>
+</header>
+
+<div class="demo-shell">
+
+  <div class="join-card" style="max-width:none; display:flex; gap:14px; align-items:flex-end; flex-wrap:wrap;">
+    <div style="flex:1; min-width:200px;">
+      <label for="accessCode">Access code</label>
+      <input type="password" id="accessCode" autocomplete="off">
+    </div>
+    <button type="button" class="btn btn-primary" id="loadBtn">Load responses</button>
+    <button type="button" class="btn btn-outline" id="csvBtn">Download CSV</button>
+    <button type="button" class="btn btn-outline" id="resetBtn">Clear all responses</button>
+  </div>
+  <p class="form-status" id="status"></p>
+
+  <div class="sidebar-card">
+    <h3>Handout</h3>
+    <p><a href="/static/handout/Maze_circle_medium2_numbered_flags_v0_4.pdf" target="_blank" rel="noopener">Learner handout (PDF)</a>
+       · Maze: MazesForFun.com, used and adapted with permission (START and EXIT arrows redrawn).</p>
+  </div>
+
+  <div class="sidebar-card">
+    <h3>Participants</h3>
+    <table class="standings-table">
+      <thead><tr><th>Code</th><th>Taps</th><th>Status</th><th>Concept best answers (of 5)</th></tr></thead>
+      <tbody id="peopleBody"></tbody>
+    </table>
+    <p class="empty-state hidden" id="peopleEmpty">No responses yet.</p>
+  </div>
+
+  <div class="sidebar-card">
+    <h3>Answers by question</h3>
+    <div id="stepsWrap"></div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <p class="fine">Basics4AI · Non-research demo. Part of Soumya K. De's PhD research, University at Buffalo.</p>
+  </div>
+</footer>
+
+<script src="/static/activity-facilitator.js"></script>
+</body>
+</html>

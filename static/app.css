@@ -79,3 +79,19 @@
 .projection-list .p-name { flex: 1; font-weight: 700; }
 .projection-list .p-meta { font-family: var(--font-mono); font-size: 0.85rem; color: var(--ink-soft); width: 10em; text-align: right; }
 .projection-empty { text-align: center; color: var(--ink-soft); padding: 60px 0; font-size: 1.1rem; }
+
+/* ---- Paper maze + concept questions activity (activity.html) ---- */
+.how-list { padding-left: 1.2em; margin: 0 0 14px; line-height: 1.55; }
+.progress-bar { height: 8px; background: var(--line); margin: 0 0 18px; }
+.progress-fill { height: 100%; width: 0; background: var(--accent); transition: width 0.2s; }
+.q-card, .reveal-card { border: 1px solid var(--line); background: var(--paper); padding: 22px 24px; margin-bottom: 18px; }
+.q-head { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; flex-wrap: wrap; }
+.flag-badge { background: var(--ink); color: #fff; font-weight: 700; padding: 3px 12px; border-radius: 999px; font-size: 0.85rem; }
+.q-tag { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: var(--ink-soft); }
+.pencil-cue { background: var(--accent-tint); color: var(--ink); border-left: 4px solid var(--accent); padding: 10px 14px; margin: 0 0 14px; }
+.q-text { font-family: var(--font-serif); font-size: 1.25rem; margin: 0 0 8px; color: var(--ink); }
+.q-options { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.q-option { text-align: left; white-space: normal; color: var(--ink); background: var(--paper); }
+.q-option:disabled { opacity: 0.6; cursor: default; }
+.reveal-card { border-left: 4px solid var(--gold); background: var(--paper-alt); color: var(--ink); }
+.reveal-verdict { font-weight: 700; margin-bottom: 8px; color: var(--accent); }

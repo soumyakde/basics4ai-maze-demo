@@ -53,6 +53,8 @@ try:
 except ImportError:
     pass
 
+from activity import router as activity_router
+
 BASE_DIR = Path(__file__).resolve().parent
 
 app = FastAPI(title="Basics4AI Paper Maze")
@@ -193,6 +195,20 @@ def serve_facilitator_page():
 @app.get("/leaderboard")
 def serve_leaderboard_page():
     return FileResponse(BASE_DIR / "static" / "leaderboard.html")
+
+
+# --- Paper maze + concept questions activity (see activity.py) ---
+app.include_router(activity_router)
+
+
+@app.get("/paper-maze")
+def serve_paper_maze_page():
+    return FileResponse(BASE_DIR / "static" / "activity.html")
+
+
+@app.get("/paper-maze/facilitator")
+def serve_paper_maze_facilitator_page():
+    return FileResponse(BASE_DIR / "static" / "activity-facilitator.html")
 
 
 class JoinBody(BaseModel):

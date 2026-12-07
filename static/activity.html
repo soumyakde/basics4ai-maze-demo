@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Paper Maze: Plan the Robot's Route — Basics4AI</title>
+<meta name="description" content="Solve a printed maze with a pencil and answer short multiple-choice questions at five numbered flags.">
+<link rel="stylesheet" href="/static/base.css">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand"><span class="mark">4AI</span>The Paper Maze</div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Paper maze + questions · Goal-based problem-solving</span>
+    <h1>Plan the Robot's Route</h1>
+    <p class="lede">You are the planner for a rescue robot. Use a pencil on the printed maze to get it from START to EXIT. At each numbered flag, stop and answer a few questions here.</p>
+  </div>
+</header>
+
+<div class="demo-shell">
+
+  <!-- ============== INTRO ============== -->
+  <section id="introScreen">
+    <div class="join-card">
+      <h3>Before you start</h3>
+      <ol class="how-list">
+        <li>Get the printed maze. <a href="/static/handout/Maze_circle_medium2_numbered_flags_v0_4.pdf" target="_blank" rel="noopener">Open or print the maze (PDF)</a> if you do not have one.</li>
+        <li>There are 5 numbered flags on the maze. Pass them in order, 1 to 5.</li>
+        <li>At each flag, stop drawing and answer a few questions here (about 3 taps per flag, about 21 taps in all).</li>
+        <li>There is no wrong way to try. Guessing and going back are allowed. Nothing is timed.</li>
+        <li>The questions are about how you think, not how fast you are.</li>
+      </ol>
+      <p class="fine">No name is needed. You will get a random code so your answers stay anonymous.</p>
+      <button type="button" class="btn btn-primary" id="startBtn">Start</button>
+      <p class="form-status" id="startStatus"></p>
+    </div>
+  </section>
+
+  <!-- ============== QUESTION ============== -->
+  <section id="questionScreen" class="hidden">
+    <div class="status-row">
+      <span class="my-name" id="myCode"></span>
+      <div class="stat"><div class="stat-value" id="progressText">1 / 21</div><div class="stat-label">Taps</div></div>
+    </div>
+    <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+    <div class="q-card" id="qCard">
+      <div class="q-head">
+        <span class="flag-badge hidden" id="flagBadge"></span>
+        <span class="q-tag" id="qTag"></span>
+      </div>
+      <p class="pencil-cue hidden" id="pencilCue"></p>
+      <h2 class="q-text" id="qText"></h2>
+      <p class="fine" id="qNote"></p>
+      <div class="q-options" id="qOptions"></div>
+    </div>
+
+    <div class="reveal-card hidden" id="revealCard" role="status">
+      <div class="reveal-verdict" id="revealVerdict"></div>
+      <p id="revealText"></p>
+      <button type="button" class="btn btn-primary" id="nextBtn">Continue</button>
+    </div>
+    <p class="form-status" id="qStatus"></p>
+  </section>
+
+  <!-- ============== DONE ============== -->
+  <section id="doneScreen" class="hidden">
+    <div class="finished-banner" id="doneBanner"></div>
+    <div class="sidebar-card">
+      <h3>All done</h3>
+      <p id="doneScore"></p>
+      <p class="fine">This activity records how you think about the maze (your strategy and reasoning). It does not measure how much you learned, and nothing here is timed. Thank you for taking part.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="container footer-inner">
+    <p class="fine">Basics4AI · Non-research demo. Answers are stored anonymously (random code, no names) only for this session. Part of Soumya K. De's PhD research, University at Buffalo.</p>
+    <p class="fine">Maze: MazesForFun.com, used and adapted with permission.</p>
+  </div>
+</footer>
+
+<script src="/static/activity.js"></script>
+</body>
+</html>
